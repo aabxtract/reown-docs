@@ -1,104 +1,121 @@
-# Reown Documentation
+Reown Documentation
 
-This repository contains the documentation for Reown. The documentation is built using [Mintlify](https://mintlify.com/).
+This repository contains the official documentation for Reown, built using the Mintlify
+ documentation framework.
 
-## Contributing to the Documentation
+We welcome contributions from the community — whether it's fixing typos, improving clarity, or adding new guides.
 
-We welcome contributions to improve our documentation! Here's how you can help:
+🚀 Contributing
 
-### Creating a Pull Request
+You can contribute to Reown’s documentation by submitting a Pull Request. Follow the steps below:
 
-1. Fork the repository
-2. Create a new branch for your changes:
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-3. Make your changes to the documentation files
-4. Commit your changes:
-   ```bash
-   git add .
-   git commit -m "Description of your changes"
-   ```
-5. Push your changes to your fork:
-   ```bash
-   git push origin feature/your-feature-name
-   ```
-6. Create a Pull Request from your fork to the main repository
-7. Fill out the PR template with a description of your changes
-8. A team member will review your PR.
+1. Fork & Branch
+git checkout -b feature/your-feature-name
 
-### Running the Documentation Locally
+2. Make Your Changes
 
-To run the documentation locally, you'll need to have Node.js installed on your machine. Then follow these steps:
+Edit or add documentation files as needed.
 
-1. Install dependencies:
-   ```bash
-   pnpm install
-   ```
-2. Run the development server:
-   ```bash
-   pnpm run dev
-   ```
+3. Commit Your Updates
+git add .
+git commit -m "Describe your changes"
 
-or 
+4. Push to Your Fork
+git push origin feature/your-feature-name
 
-1. Install the Mintlify CLI globally:
-   ```bash
-   npm install -g mintlify
-   ```
+5. Open a Pull Request
 
-2. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/reown-docs.git
-   cd reown-docs
-   ```
+Create a PR from your branch to the main repository and fill out the PR template.
+A team member will review and provide feedback.
 
-3. Start the development server:
-   ```bash
-   mintlify dev
-   ```
+🖥️ Running the Documentation Locally
 
-4. Open your browser and navigate to `http://localhost:3000` to view the documentation
+You’ll need Node.js installed. You can run the docs locally using either pnpm or the Mintlify CLI.
 
-The development server will automatically reload when you make changes to the documentation files.
+Option A — Using pnpm
 
-### Documentation Structure
+Install dependencies:
 
-- `/api` - API documentation
-- `/advanced` - Advanced usage guides
-- `/appkit` - AppKit documentation
-- `/cloud` - Cloud documentation
-- `/components` - UI components documentation
-- `/snippets` - Code snippets and examples
-- `/web3modal` - Web3Modal documentation
-- `/walletkit` - WalletKit documentation
-
-### Writing Documentation
-
-- Documentation files are written in MDX format
-- Images should be placed in the `/images` directory
-- Follow the existing documentation style and formatting
-- Use clear and concise language
-- Include code examples where appropriate
-- Test all code snippets to ensure they work as expected
-
-### Building a project with AI?
-
-If you're using Cursor IDE (or another AI-based IDE) to build a project with Reown AppKit, we provide a `.mdc` file that enhances your development experience. The `reown-appkit.mdc` file in this repository contains Cursor-specific rules and type hints for Reown AppKit.
-
-To use it in your project:
-
-1. Copy the `reown-appkit.mdc` file from this repository
-2. Create a `.cursor/rules` folder in your project's root directory (if it doesn't exist)
-3. Place the `.mdc` file in your project's `.cursor/rules` folder
-
-For more info, refer to [Cursor's documentation](https://docs.cursor.com/context/rules#project-rules).
+pnpm install
 
 
-### Need Help?
+Start the development server:
 
-If you have any questions or need help with your contribution, please:
-1. Check the existing documentation
-2. Reach out to the team on [Discord](https://discord.gg/reown)
+pnpm run dev
 
-Thank you for contributing to Reown's documentation! 
+Option B — Using Mintlify CLI
+
+Install Mintlify globally:
+
+npm install -g mintlify
+
+
+Clone the repository:
+
+git clone https://github.com/your-username/reown-docs.git
+cd reown-docs
+
+
+Start the server:
+
+mintlify dev
+
+
+Open the docs in your browser:
+http://localhost:3000
+
+The server reloads automatically as you update files.
+
+📂 Documentation Structure
+/api         → API references
+/advanced    → Advanced guides and deep dives
+/appkit      → AppKit usage and setup
+/cloud       → Reown Cloud documentation
+/components  → UI components and examples
+/snippets    → Code samples and reusable snippets
+/web3modal   → Web3Modal documentation
+/walletkit   → WalletKit documentation
+
+
+All documentation is written in MDX.
+
+✍️ Writing Guidelines
+
+When adding or editing content:
+
+Use simple and clear language
+
+Follow the existing style and tone
+
+Place images inside the /images folder
+
+Include code samples where helpful
+
+Ensure all code examples work correctly
+
+Avoid overly long explanations — concise is better
+
+🤖 Using Reown With AI IDEs (Cursor)
+
+If you're using Cursor IDE or any AI-powered editor with Reown AppKit, this repo includes a .mdc rules file to improve code understanding and autocomplete.
+
+To enable it:
+
+Copy the reown-appkit.mdc file to your project
+
+Create a .cursor/rules folder in your project root
+
+Place the .mdc file inside .cursor/rules
+
+Learn more in Cursor’s docs: https://docs.cursor.com/context/rules#project-rules
+
+💬 Need Help?
+
+Before opening an issue:
+
+Check existing docs
+
+Join our community on Discord:
+https://discord.gg/reown
+
+Thanks for helping improve Reown’s documentation! 🙌
